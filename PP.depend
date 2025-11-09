@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1715158267 source:c:\users\alex\desktop\pp\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<conio.h>
+
